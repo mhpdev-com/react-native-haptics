@@ -62,7 +62,7 @@
   "bugs": {
     "url": "https://github.com/mhpdev-com/react-native-haptics/issues"
   },
-  "homepage": "https://github.com/mhpdev-com/react-native-haptics#readme",
+  "homepage": "https://docs.mhpdev.com/react-native-haptics",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },

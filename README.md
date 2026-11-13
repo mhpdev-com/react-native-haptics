@@ -1,13 +1,13 @@
 <p align="center">
   <a href="https://mhpdev.com" target="_blank">
-    <img src="./docs/banner.png" alt="React Native Haptics Banner" style="max-width:100%;height:auto;" />
+    <img src="./images/banner.png" alt="React Native Haptics Banner" style="max-width:100%;height:auto;" />
   </a>
 </p>
 
 A high-performance React Native library for iOS haptics and Android vibration effects.
 
 <div align="center">
-  <a href="./docs/USAGE.md">Documentation</a> · <a href="./example/">Example</a>
+  <a href="https://docs.mhpdev.com/react-native-haptics">Documentation</a> · <a href="./example/">Example</a>
 </div>
 <br/>
 
@@ -67,7 +67,7 @@ For Expo projects, follow these steps:
 
 ## Usage
 
-To learn how to use the library, check out the [usage section](./docs/USAGE.md).
+To learn how to use the library, check out the [documentation](https://docs.mhpdev.com/react-native-haptics).
 
 ## Benchmarks (RN Haptics vs Expo Haptics)
 
